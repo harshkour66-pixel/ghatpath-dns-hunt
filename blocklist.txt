@@ -1,0 +1,14 @@
+# Ghatpath Coach Lines — Recommended DNS Blocklist (Q3 2026-27 Hunt, 16-22 Nov 2026)
+# One registered domain per line, lower case, no wildcards.
+# H1: C2 beaconing (BGM-CTR-02)
+cdn-mirror-sync.example
+# H2: DGA resolved C2 domains (HQ-LT-ACC07)
+bzd4oepvbncride.example
+vxecauqwrzert.example
+ijskfrgluefp.example
+# H3: DNS tunnelling / exfiltration (HQ-SRV-RPT01)
+cloudsync-backup.example
+# H4: Initial-access phishing / download lures (BGM-CTR-02 & HQ-LT-ACC07)
+ghatpaht-refunds.example
+quickfile-share.example
+invoice-viewer-pro.example
